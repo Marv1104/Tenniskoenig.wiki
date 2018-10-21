@@ -69,18 +69,18 @@ Introduction
 Purpose
 -------
 
->   The purpose of this document is to provide a general overview and a detailed
->   description of the Tenniskönig project. In order of achieving this, it
->   explains the general vision or rather the purpose and all the features of
->   the product. This document offers insights into the system, its interfaces
->   and the constraints of the product.
+The purpose of this document is to provide a general overview and a detailed
+description of the Tenniskönig project. In order of achieving this, it
+explains the general vision or rather the purpose and all the features of
+the product. This document offers insights into the system, its interfaces
+and the constraints of the product.
 
 Scope
 -----
 
->   This document is designed for internal use only and will outline the
->   development process of the project. An overview of the features and modules
->   of the product are documented in the use case diagram (Overall Description).
+This document is designed for internal use only and will outline the
+development process of the project. An overview of the features and modules
+of the product are documented in the use case diagram (Overall Description).
 
 Definitions, Acronyms, and Abbreviations
 ----------------------------------------
@@ -95,9 +95,9 @@ References
 Overview
 --------
 
->   The following chapters contain our vision and perspective in the Overall
->   Description based on the use case diagram as well as more detailed software
->   requirements.
+The following chapters contain our vision and perspective in the Overall
+Description based on the use case diagram as well as more detailed software
+requirements.
 
 Overall Description
 ===================
@@ -121,18 +121,18 @@ Overall Description
 
 >   (Die funktionen wie wir sie nach einander implementieren wollen)
 
->   Technologies
+####   Technologies
 
->   IDE: IntellijID
+-   IDE: IntellijID
 
->   Version-Control: GitHub
+-   Version-Control: GitHub
 
->   Projekt-Management(kein besseres wort gefunden): Jira
+-   Scrum-Board: Jira
 
->   User characteristics
+####   User characteristics
 
->   The user must be a children under the age of ?? And must be a member of the
->   tennis-club.
+The user must be a children under the age of 18 And must be a member of the
+tennis-club.
 
 Specific Requirements 
 ======================
@@ -140,11 +140,11 @@ Specific Requirements
 Functionality - Website
 -----------------------
 
--   Entry score
+-   Create match
 
--   Score overview
+-   Matches overview
 
--   Edit scores (Admins)
+-   Edit matches (Admins)
 
 -   Register player
 
@@ -153,8 +153,8 @@ Functionality - Website
 Usability 
 ----------
 
->   The user should know how to use a website. No additional requirements are
->   needed as the website is more self-explanatory.
+The user should know how to use a website. No additional requirements are
+needed as the website is more self-explanatory.
 
 Reliability 
 ------------
@@ -162,18 +162,30 @@ Reliability
 Performance
 -----------
 
+#### Response time
+The response time of our web application should be as low as possible.
+
+#### Capacity
+The system should be capable to manage a minimum of 50 users. As the application will be only used locally the user are restricted by the members of the tennis club.
+
 Supportability
 --------------
+
+In order to maintain supportability and readability of our code. We will follow the clean code standard as far as possible (see below).
+
+In order to test language and platform versions, a continuous integration service is required which runs tests on combinations of platform and language versions.
 
 Design Constraints
 ------------------
 
+Our Android application should implement the MVC pattern.
+
 On-line User Documentation and Help System Requirements
 -------------------------------------------------------
 
-*As the whole website will be built in an intuitive design, it should be
+As the whole website will be built in an intuitive design, it should be
 self-explanatory. But if there are any question we will have an separate blog
-where users can find information.*
+where users can find information.
 
 Purchased Components
 --------------------
@@ -220,15 +232,15 @@ Licensing Requirements
 Legal, Copyright, and Other Notices
 -----------------------------------
 
->   The "WGPlaner" team will not take any responsibility for incorrect bills or
->   lost data. The "WGPlaner" logo may only be used for the official "WGPlaner"
->   android application.
+>   The "Tenniskönig" team will not take any responsibility for incorrect bills or
+>   lost data. The "Tenniskönig" logo may only be used for the official "Tenniskönig"
+>   web application.
 
 Applicable Standards
 --------------------
 
->   The following Clean Code standards are going to be applied to the code as
->   far as possible:
+The following Clean Code standards are going to be applied to the code as
+far as possible:
 
 1.  Follow a consistent coding standard ([Google Java Style
     Guide](https://google.github.io/styleguide/javaguide.html))
