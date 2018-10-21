@@ -196,13 +196,13 @@ Interfaces
 
 ### User Interfaces
 
--   *Dashboard, (startpage) shows each player all his matches*
+-   Dashboard, (startpage) shows each player all his matches
 
--   *Admin-Dashboard, for Admins to edit all matches*
+-   Admin-Dashboard, for Admins to edit all matches
 
--   *CreateMatch, to create a new match*
+-   CreateMatch, to create a new match
 
--   *Profilsite, to manage your profile*
+-   Profilsite, to manage your profile
 
 -   Information shows the current high score list and the official rules
 
