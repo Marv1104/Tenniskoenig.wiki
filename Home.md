@@ -173,7 +173,7 @@ In order to test language and platform versions, a continuous integration servic
 3.6 Design Constraints
 ------------------
 
-Our Android application should implement the MVC pattern.
+Our Web application should implement the MVC pattern.
 
 3.7 On-line User Documentation and Help System Requirements
 -------------------------------------------------------
