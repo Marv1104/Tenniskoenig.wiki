@@ -64,10 +64,10 @@ Table of Contents
 
 4. Supporting Information 
 
-Introduction
+1. Introduction
 ============
 
-Purpose
+1.1 Purpose
 -------
 
 The purpose of this document is to provide a general overview and a detailed
@@ -76,31 +76,31 @@ explains the general vision or rather the purpose and all the features of
 the product. This document offers insights into the system, its interfaces
 and the constraints of the product.
 
-Scope
+1.2 Scope
 -----
 
 This document is designed for internal use only and will outline the
 development process of the project. An overview of the features and modules
 of the product are documented in the use case diagram (Overall Description).
 
-Definitions, Acronyms, and Abbreviations
+1.3 Definitions, Acronyms, and Abbreviations
 ----------------------------------------
 
-References
+1.4 References
 ----------
 
 | Blog   | <https://tenniskoenig.blogspot.com/>       |
 |--------|--------------------------------------------|
 | GitHub | <https://github.com/Marv1104/Tenniskoenig> |
 
-Overview
+1.5 Overview
 --------
 
 The following chapters contain our vision and perspective in the Overall
 Description based on the use case diagram as well as more detailed software
 requirements.
 
-Overall Description
+2. Overall Description
 ===================
 
 The Website is developed for a local tennis-club. The children can insert their games,
@@ -128,10 +128,10 @@ an admin which have the right to give those downgrade.
 The user must be a children under the age of 18 And must be a member of the
 tennis-club.
 
-Specific Requirements 
+3. Specific Requirements 
 ======================
 
-Functionality - Website
+3.1 Functionality - Website
 -----------------------
 
 -   Create match
@@ -144,16 +144,16 @@ Functionality - Website
 
 -   Instruction (?)
 
-Usability 
+3.2 Usability 
 ----------
 
 The user should know how to use a website. No additional requirements are
 needed as the website is more self-explanatory.
 
-Reliability 
+3.3 Reliability 
 ------------
 
-Performance
+3.4 Performance
 -----------
 
 #### Response time
@@ -162,31 +162,31 @@ The response time of our web application should be as low as possible.
 #### Capacity
 The system should be capable to manage a minimum of 50 users. As the application will be only used locally the user are restricted by the members of the tennis club.
 
-Supportability
+3.5 Supportability
 --------------
 
 In order to maintain supportability and readability of our code. We will follow the clean code standard as far as possible (see below).
 
 In order to test language and platform versions, a continuous integration service is required which runs tests on combinations of platform and language versions.
 
-Design Constraints
+3.6 Design Constraints
 ------------------
 
 Our Android application should implement the MVC pattern.
 
-On-line User Documentation and Help System Requirements
+3.7 On-line User Documentation and Help System Requirements
 -------------------------------------------------------
 
 As the whole website will be built in an intuitive design, it should be
 self-explanatory. But if there are any question we will have an separate blog
 where users can find information.
 
-Purchased Components
+3.8 Purchased Components
 --------------------
 
 (n/a)
 
-Interfaces
+3.9 Interfaces
 ----------
 
 ### User Interfaces
