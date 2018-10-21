@@ -1,4 +1,3 @@
-# Tenniskönig
 
 Version \<1.0\>
 
