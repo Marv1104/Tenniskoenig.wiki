@@ -103,24 +103,17 @@ requirements.
 Overall Description
 ===================
 
->   The Website is developed for a tennis-club. The kids can insert their games,
->   than they get points. At the moment the kids write their games in tables and
->   somebody must calculate the highscore-table. This table should be built
->   automatically and every visitor of the website could see it. The rules for
->   the competition are given by the tennis-club. If somebody write down an
->   incorrect game, the result is a downgrade of his points. So the website need
->   an admin which have the right to give those downgrade.
-
->   (Viele Fehler… das ist ungefähr was ich hier schreiben würde. Nochmals
->   Prüfen bitte.)
+The Website is developed for a local tennis-club. The children can insert their games,
+for each game they get points. At the end of the year the child how play the most tennis over the summer is honored. This should give the children an incentive to play more tennis. At the moment the kids write their games in tables and
+the high score-table have to be calculated manually. With our we application this table should be built
+automatically and so every visitor of the website could see it and no more paper and tables are need. The rules for
+the competition are given by the tennis-club. If somebody write down an
+incorrect game, the result is a downgrade of his points. So the website need
+an admin which have the right to give those downgrade.
 
 >   Product perspective
 
->   (Hier vllt das komische Schaubild)
-
 >   Product functions
-
->   (Die funktionen wie wir sie nach einander implementieren wollen)
 
 ####   Technologies
 
