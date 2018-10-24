@@ -12,8 +12,18 @@ UML Diagram:
 
 ### 2.2 Mock-Up
 
+Match child vs. child
+
 ![MUP][]
- 
+
+Match child vs. adult
+
+![MUPADULT][]
+
+Match team vs. team
+
+![MUPTEAM][]
+
 ## 3. Special Requirements
 ## 4. Preconditions
 The main preconditions for this use case are:
@@ -26,4 +36,6 @@ If a match has been added it must be added with the server.
 
 
 [UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateMatch.png "UML Diagram"
-[MUP]: Linkhier! "Mockup"
+[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/enter%20match/EnterMatch.png "Mockup"
+[MUPADULT]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/enter%20match/EnterMatchAdult.png "MUP"
+[MUPTEAM]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/enter%20match/EnterMatchDouble.png "MUP"
