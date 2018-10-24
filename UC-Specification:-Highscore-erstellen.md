@@ -25,4 +25,4 @@ The main preconditions for this use case are:
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
 [UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateHighscore.png "UML Diagram"
-[MUP]: Linkhier! "Mockup"
+[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/viewHighscores/Highscore.png "Mockup"
