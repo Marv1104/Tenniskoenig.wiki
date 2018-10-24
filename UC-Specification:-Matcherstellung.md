@@ -8,7 +8,7 @@ This Use-case allows users to create a new match. A match is played by minimum t
 
 UML Diagram:
 
-![UML Diagram missing](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateMatch.png)
+![UML][]
    1. Mock-Up
 
 Mock-Up:
@@ -22,3 +22,6 @@ The main preconditions for this use case are:
 ## 1. Postconditions
 If a match has been added it must be added with the server.
 ## 1. Extension Points
+
+
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateMatch.png "UML Diagram"
