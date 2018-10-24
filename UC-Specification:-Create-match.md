@@ -34,6 +34,7 @@ The main preconditions for this use case are:
 If a match has been added it must be added with the server.
 ## 6. Extension Points
 
+You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
 [UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateMatch.png "UML Diagram"
 [MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/enter%20match/EnterMatch.png "Mockup"
