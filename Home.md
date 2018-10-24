@@ -63,7 +63,7 @@ explains the general vision or rather the purpose and all the features of
 the product. This document offers insights into the system, its interfaces
 and the constraints of the product.
 
-1.2 Scope
+## 1.2 Scope
 
 
 This document is designed for internal use only and will outline the
