@@ -72,7 +72,17 @@ of the product are documented in the use case diagram (Overall Description).
 
 ## 1.3 Definitions, Acronyms, and Abbreviations
 
-(tbd)
+| Abbrevation | Description                            |
+| ----------- | -------------------------------------- |
+| API         | Application programming interface      |
+| MVC         | Model View Controller                  |
+| REST        | Representational state transfer        |
+| SDK         | Software development kit               |
+| SRS         | Software Requirements Specification    |
+| UC          | Use Case                               |
+| VCS         | Version Control System                 |
+| n/a         | not applicable                         |
+| tbd         | to be determined                       |
 
 ## 1.4 References
 
