@@ -14,7 +14,17 @@ The scope of this SAS is to show the architecture of our Tenniskönig webapp. Th
 
 ## Definitions, Acronyms, and Abbreviations
 
-[This subsection provides the definitions of all terms, acronyms, and abbreviations required to properly interpret the **Software Architecture Document**. This information may be provided by reference to the project’s Glossary.]
+| Abbrevation | Description                            |
+| ----------- | -------------------------------------- |
+| API         | Application programming interface      |
+| MVC         | Model View Controller                  |
+| REST        | Representational state transfer        |
+| SDK         | Software development kit               |
+| SRS         | Software Requirements Specification    |
+| UC          | Use Case                               |
+| VCS         | Version Control System                 |
+| n/a         | not applicable                         |
+| tbd         | to be determined                       |
 
 ## References
 
