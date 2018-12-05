@@ -42,6 +42,9 @@ This Document contains information about our software architecture. In more deta
 
 # Use-Case View
 
+
+![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagramm.png)
+
 [This section lists use cases or scenarios from the use-case model if they represent some significant, central functionality of the final system, or if they have a large architectural coverage—they exercise many architectural elements or if they stress or illustrate a specific, delicate point of the architecture.]
 
 ## Use-Case Realizations
