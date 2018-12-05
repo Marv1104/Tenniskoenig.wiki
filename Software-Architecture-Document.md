@@ -28,11 +28,11 @@ The scope of this SAS is to show the architecture of our Tenniskönig webapp. Th
 
 ## References
 
-[This subsection provides a complete list of all documents referenced elsewhere in the **Software Architecture Document**. Identify each document by title, report number (if applicable), date, and publishing organization. Specify the sources from which the references can be obtained. This information may be provided by reference to an appendix or to another document.]
+[Unser Blog](http://tenniskoenig.blogspot.com/)
 
 ## Overview
 
-[This subsection describes what the rest of the **Software Architecture Document** contains and explains how the **Software Architecture Document** is organized.]
+This Document contains information about our software architecture. In more details, you can find information about Architectural Representation, Architectural Goals and Constraints, Use-Case View, Logical View, Process View, Deployment View, Implementation View, Data View, Size and Performance and Quality.
 
 # Architectural Representation
 
