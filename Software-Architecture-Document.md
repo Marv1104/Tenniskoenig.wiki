@@ -66,7 +66,7 @@ For each significant class in the package, include its name, brief description, 
 
 # Process View
 
-[This section describes the system's decomposition into lightweight processes (single threads of control) and heavyweight processes (groupings of lightweight processes). Organize the section by groups of processes that communicate or interact. Describe the main modes of communication between processes, such as message passing, interrupts, and rendezvous.]
+n/a
 
 # Deployment View
 
@@ -74,15 +74,15 @@ For each significant class in the package, include its name, brief description, 
 
 # Implementation View
 
-[This section describes the overall structure of the implementation model, the decomposition of the software into layers and subsystems in the implementation model, and any architecturally significant components.]
+n/a
 
 ## Overview
 
-[This subsection names and defines the various layers and their contents, the rules that govern the inclusion to a given layer, and the boundaries between layers. Include a component diagram that shows the relations between layers. ]
+n/a
 
 ## Layers
 
-[For each layer, include a subsection with its name, an enumeration of the subsystems located in the layer, and a component diagram.]
+n/a
 
 # Data View (optional)
 
@@ -90,8 +90,8 @@ For each significant class in the package, include its name, brief description, 
 
 # Size and Performance
 
-[A description of the major dimensioning characteristics of the software that impact the architecture, as well as the target performance constraints.]
+n/a
 
 # Quality
 
-[A description of how the software architecture contributes to all capabilities (other than functionality) of the system: extensibility, reliability, portability, and so on. If these characteristics have special significance, such as safety, security or privacy implications, they must be clearly delineated.]
+n/a
