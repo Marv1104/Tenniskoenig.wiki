@@ -30,10 +30,14 @@ Feature: calculateHighscore
 ![MUP][]
  
 ## 3. Special Requirements
+n/a
+
 ## 4. Preconditions
-The main preconditions for this use case are:
+None, every visitor can view the Highscore. 
+And if there is no mathch in the DB, the table will be empty
  
 ## 5. Postconditions
+n/a
 
 ## 6. Extension Points
 
