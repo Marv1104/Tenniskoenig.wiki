@@ -34,6 +34,8 @@ This Document contains information about our software architecture. In more deta
 
 # Architectural Representation
 
+In our webapplication we are using the MVC-Pattern:
+![MVC](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/MVC.png)
 [This section describes what software architecture is for the current system, and how it is represented. Of the **Use-Case**, **Logical**, **Process**, **Deployment**, and **Implementation Views**, it enumerates the views that are necessary, and for each view, explains what types of model elements it contains.]
 
 # Architectural Goals and Constraints
@@ -42,10 +44,8 @@ This Document contains information about our software architecture. In more deta
 
 # Use-Case View
 
-This is our overall Usecase diagram:
+In this section you can have a look at our overall Use-Case Diagram:
 ![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagramm.png)
-
-[This section lists use cases or scenarios from the use-case model if they represent some significant, central functionality of the final system, or if they have a large architectural coverage—they exercise many architectural elements or if they stress or illustrate a specific, delicate point of the architecture.]
 
 ## Use-Case Realizations
 
