@@ -89,7 +89,7 @@ n/a
 
 Here you can see our Entity-Relationship model:
 
-![ERM-Diagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/EERModelDBTenniskoenig.svg)
+![ERM-Diagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ErmDiamgram.PNG)
 
 # Size and Performance
 
