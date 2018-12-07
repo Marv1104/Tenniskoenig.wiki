@@ -36,11 +36,10 @@ This Document contains information about our software architecture. In more deta
 
 In our webapplication we are using the MVC-Pattern:
 ![MVC](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/MVC.png)
-[This section describes what software architecture is for the current system, and how it is represented. Of the **Use-Case**, **Logical**, **Process**, **Deployment**, and **Implementation Views**, it enumerates the views that are necessary, and for each view, explains what types of model elements it contains.]
 
 # Architectural Goals and Constraints
 
-[This section describes the software requirements and objectives that have some significant impact on the architecture; for example, safety, security, privacy, use of an off-the-shelf product, portability, distribution, and reuse. It also captures the special constraints that may apply: design and implementation strategy, development tools, team structure, schedule, legacy code, and so on.]
+tbd
 
 # Use-Case View
 
@@ -48,22 +47,19 @@ In this section you can have a look at our overall Use-Case Diagram:
 ![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagramm.png)
 
 ## Use-Case Realizations
-
-[This section illustrates how the software actually works by giving a few selected use-case (or scenario) realizations, and explains how the various design model elements contribute to their functionality.]
+tbd
 
 # Logical View
 
-[This section describes the architecturally significant parts of the design model, such as its decomposition into subsystems and packages. And for each significant package, its decomposition into classes and class utilities. You should introduce architecturally significant classes and describe their responsibilities, as well as a few very important relationships, operations, and attributes.]
+tbd
 
 ## Overview
 
-[This subsection describes the overall decomposition of the design model in terms of its package hierarchy and layers.]
+tbd
 
 ## Architecturally Significant Design Packages
 
-[For each significant package, include a subsection with its name, its brief description, and a diagram with all significant classes and packages contained within the package.
-
-For each significant class in the package, include its name, brief description, and, optionally, a description of some of its major responsibilities, operations, and attributes.]
+tbd
 
 # Process View
 
@@ -71,7 +67,7 @@ n/a
 
 # Deployment View
 
-[This section describes one or more physical network (hardware) configurations on which the software is deployed and run. It is a view of the Deployment Model. At a minimum for each configuration it should indicate the physical nodes (computers, CPUs) that execute the software and their interconnections (bus, LAN, point-to-point, and so on.) Also include a mapping of the processes of the **Process View** onto the physical nodes.]
+tbd
 
 # Implementation View
 
