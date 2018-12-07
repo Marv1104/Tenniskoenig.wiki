@@ -44,7 +44,7 @@ tbd
 # Use-Case View
 
 In this section you can have a look at our overall Use-Case Diagram:
-![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagramm.png)
+![UseCaseView](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagram.png)
 
 ## Use-Case Realizations
 tbd
