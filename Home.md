@@ -113,7 +113,7 @@ an admin which have the right to give those downgrade.
 
 >   Product functions
 
-![UseCaseDiagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagramm.png)
+![UseCaseDiagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/Use_Case_Diagram.png)
 
 ####   Technologies
 
