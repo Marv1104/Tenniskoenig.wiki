@@ -13,16 +13,16 @@ UML Diagram:
 
 [Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewRules.feature):
 ```gherkin 
-Feature: viewMatchHistory
+Feature: viewRules
 
-  As a logged-in User
-  I Want to view all match i have played
+  As a User
+  I Want to read the rules of tenniskoenig
 
-  Scenario: view the penalties list
+  Scenario: view the rules
     Given I am on the hompepage
-    When I click on element having id "matchHistory"
-    Then I am on the matchHistory page
-    And element having id "matchHistoryListTable" should be present
+    When I click on element having id "viewRules"
+    Then I am on the rules page
+    And element having id "rules" should be present
 ```
 
 ### 2.2 Mock-Up
