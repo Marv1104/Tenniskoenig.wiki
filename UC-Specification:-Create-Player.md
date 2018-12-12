@@ -1,0 +1,47 @@
+## 1. View Penalties
+### 1.1 Brief Description
+This Use-case allows every visitor of the website to read the rules of Tenniskönig.
+So everybody can have a look on them.
+
+## 2. Flow of Events
+
+### 2.1 Basic Flow
+
+UML Diagram:
+
+![UML][]
+
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewRules.feature):
+```gherkin 
+Feature: viewMatchHistory
+
+  As a logged-in User
+  I Want to view all match i have played
+
+  Scenario: view the penalties list
+    Given I am on the hompepage
+    When I click on element having id "matchHistory"
+    Then I am on the matchHistory page
+    And element having id "matchHistoryListTable" should be present
+```
+
+### 2.2 Mock-Up
+
+![MUP][]
+ 
+## 3. Special Requirements
+n/a
+
+## 4. Preconditions
+User has to be logged in, in order to view their played games.
+The user played games before.
+ 
+## 5. Postconditions
+n/a
+
+## 6. Extension Points
+
+You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
+
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewRules/UCRules.png "UML Diagram"
+[MUP]:  "Mockup"
