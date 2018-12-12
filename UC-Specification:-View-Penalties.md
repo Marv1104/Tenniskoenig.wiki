@@ -12,17 +12,16 @@ UML Diagram:
 
 [Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewPenalties.feature):
 ```gherkin 
-Feature: calculateHighscore
+Feature: viewPenalties
 
   As a logged-in User
-  I Want to view the highscore list
+  I Want to view my penalties
 
-  Scenario: view the highscore list
-    Given I am logged in
-    And I am on the hompepage
-    When I click on element having id "highscoreList"
-    Then I am on the higscore page
-    And element having id "highscoreListTable" should be present
+  Scenario: view the penalties list
+    Given I am on the hompepage
+    When I click on element having id "penalties"
+    Then I am on the penaltie page
+    And element having id "penaltyListTable" should be present
 ```
 
 ### 2.2 Mock-Up
