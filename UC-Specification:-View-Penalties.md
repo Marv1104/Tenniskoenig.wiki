@@ -10,7 +10,7 @@ UML Diagram:
 
 ![UML][]
 
-[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/feature/):
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewPenalties.feature):
 ```gherkin 
 Feature: calculateHighscore
 
