@@ -1,6 +1,6 @@
 ## 1. Create Highscore
 ### 1.1 Brief Description
-This Use-case allows users to get a high-score-list. The list is built with the data from the played matches.
+This Use-case allows users to view their penalties. The list is queried from the database, where games have negative points, as this represent the penalty.
 
 ## 2. Flow of Events
 
@@ -32,8 +32,8 @@ Feature: viewPenalties
 n/a
 
 ## 4. Preconditions
-None, every visitor can view the Highscore. 
-And if there is no mathch in the DB, the table will be empty
+User has to be logged in, in order to view their penalties.
+If the user has no penalties he will see an empty list.
  
 ## 5. Postconditions
 n/a
