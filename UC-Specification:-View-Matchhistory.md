@@ -10,19 +10,18 @@ UML Diagram:
 
 ![UML][]
 
-[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/feature/calculateHighscore.feature):
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewMatchHistory.feature):
 ```gherkin 
-Feature: calculateHighscore
+Feature: viewPenalties
 
   As a logged-in User
-  I Want to view the highscore list
+  I Want to view my penalties
 
-  Scenario: view the highscore list
-    Given I am logged in
-    And I am on the hompepage
-    When I click on element having id "highscoreList"
-    Then I am on the higscore page
-    And element having id "highscoreListTable" should be present
+  Scenario: view the penalties list
+    Given I am on the hompepage
+    When I click on element having id "penalties"
+    Then I am on the penaltie page
+    And element having id "penaltyListTable" should be present
 ```
 
 ### 2.2 Mock-Up
@@ -43,5 +42,5 @@ n/a
 
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateHighscore.png "UML Diagram"
-[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/viewHighscores/Highscore.png "Mockup"
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewMatchHistory/UCMatchHistory.png "UML Diagram"
+[MUP]:  "Mockup"
