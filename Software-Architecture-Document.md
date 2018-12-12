@@ -51,7 +51,7 @@ tbd
 
 # Logical View
 
-tbd
+![ClassDiagram](https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ClassDiagram.svg)
 
 ## Overview
 
