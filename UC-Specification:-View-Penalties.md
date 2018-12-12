@@ -43,5 +43,5 @@ n/a
 
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use case mockups/viewPenalty/UCPenalty.png "UML Diagram"
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewPenalty/UCPenalty.png "UML Diagram"
 [MUP]:  "Mockup"
