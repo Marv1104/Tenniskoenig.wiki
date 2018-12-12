@@ -10,7 +10,7 @@ UML Diagram:
 
 ![UML][]
 
-[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/feature/calculateHighscore.feature):
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/feature/):
 ```gherkin 
 Feature: calculateHighscore
 
@@ -43,5 +43,5 @@ n/a
 
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateHighscore.png "UML Diagram"
-[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/viewHighscores/Highscore.png "Mockup"
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use case mockups/viewPenalty/UCPenalty.png "UML Diagram"
+[MUP]:  "Mockup"
