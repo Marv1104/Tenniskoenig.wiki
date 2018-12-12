@@ -10,7 +10,7 @@ UML Diagram:
 
 ![UML][]
 
-[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewPenalties.feature):
+[Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewMatchHistory.feature):
 ```gherkin 
 Feature: viewPenalties
 
@@ -42,5 +42,5 @@ n/a
 
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
-[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewPenalty/UCPenalty.png "UML Diagram"
+[UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewMatchHistory/UCMatchHistory.png "UML Diagram"
 [MUP]:  "Mockup"
