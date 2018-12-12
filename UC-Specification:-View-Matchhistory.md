@@ -12,16 +12,16 @@ UML Diagram:
 
 [Narrative](https://github.com/Marv1104/Tenniskoenig/blob/master/src/test/resources/viewMatchHistory.feature):
 ```gherkin 
-Feature: viewPenalties
+Feature: viewMatchHistory
 
   As a logged-in User
-  I Want to view my penalties
+  I Want to view all match i have played
 
   Scenario: view the penalties list
     Given I am on the hompepage
-    When I click on element having id "penalties"
-    Then I am on the penaltie page
-    And element having id "penaltyListTable" should be present
+    When I click on element having id "matchHistory"
+    Then I am on the matchHistory page
+    And element having id "matchHistoryListTable" should be present
 ```
 
 ### 2.2 Mock-Up
