@@ -44,4 +44,4 @@ n/a
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
 [UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewRules/UCRules.png "UML Diagram"
-[MUP]:  "Mockup"
+[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use-case_mockup/viewRules/MUPRules.png "Mockup"
