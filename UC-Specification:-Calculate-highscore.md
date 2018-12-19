@@ -44,4 +44,4 @@ n/a
 You can find our SRS here: [Wiki-Home](https://github.com/Marv1104/Tenniskoenig/wiki)
 
 [UML]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/ActivityDiagram_CreateHighscore.png "UML Diagram"
-[MUP]: https://github.com/Marv1104/Tenniskoenig/blob/master/documentation/use%20case%20mockups/viewHighscores/Highscore.png "Mockup"
+[MUP]: https://github.com/Marv1104/Tenniskoenig/tree/master/documentation/use-case_mockup/viewHighscores/Highscore.png "Mockup"
